@@ -1,0 +1,10 @@
+---
+format: revealjs
+filters:
+  - geogebra
+---
+
+## Explore the curve
+
+::: {.geogebra id=rtr26rrs width=960 height=480}
+:::
